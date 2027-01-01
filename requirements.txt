@@ -1,0 +1,9 @@
+# The saved results come from Kaggle (Python 3.13, CUDA GPU) with torch 2.11.0.
+# The versions of the other packages were not recorded.
+torch==2.11.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+notebook
